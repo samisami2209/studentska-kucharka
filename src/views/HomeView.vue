@@ -1,3 +1,16 @@
+<script setup>
+import { onMounted } from 'vue'
+import { storeToRefs } from 'pinia'
+import { RouterLink } from 'vue-router'
+import RecipeCard from '../components/RecipeCard.vue'
+import { useRecipesStore } from '../stores/recipes'
+
+const recipesStore = useRecipesStore()
+const { recipes, loading, error } = storeToRefs(recipesStore)
+
+onMounted(recipesStore.loadRecipes)
+</script>
+
 <template>
   <div class="home-page">
     <section class="hero" aria-labelledby="hero-title">
@@ -54,6 +67,28 @@
           <p>Ulož si obľúbené a pridaj vlastné.</p>
         </div>
       </article>
+    </section>
+
+    <section class="featured-recipes" aria-labelledby="featured-title">
+      <div class="featured-heading">
+        <div>
+          <p class="eyebrow">Najchutnejšie tipy</p>
+          <h2 id="featured-title">Recepty na dnešný deň</h2>
+        </div>
+        <RouterLink class="button-secondary" to="/recepty">Pozrieť všetko</RouterLink>
+      </div>
+
+      <p v-if="loading" class="recipe-status" role="status">Načítavam recepty...</p>
+      <p v-else-if="error" class="recipe-status recipe-error" role="alert">{{ error }}</p>
+      <div v-else class="recipe-grid">
+        <RecipeCard
+          v-for="recipe in recipes.slice(0, 3)"
+          :key="recipe.id"
+          :recipe="recipe"
+          :is-favorite="recipesStore.isFavorite(recipe.id)"
+          @toggle-favorite="recipesStore.toggleFavorite"
+        />
+      </div>
     </section>
   </div>
 </template>

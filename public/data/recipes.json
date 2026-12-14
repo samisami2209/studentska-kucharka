@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Cestoviny s avokádovou omáčkou",
+    "category": "Cestoviny",
+    "time": 12,
+    "difficulty": "Ľahké",
+    "rating": 4.8,
+    "image": "🍝",
+    "description": "Krémové cestoviny bez vareného dresingu, pripravené z avokáda, citróna a čerstvého česnaku.",
+    "ingredients": ["200 g cestovín", "1 zrelé avokádo", "1 citrón", "2 strúčiky cesnaku", "Parmezán"]
+  },
+  {
+    "id": 2,
+    "title": "Toast s vajíčkom a špenátom",
+    "category": "Raňajky",
+    "time": 8,
+    "difficulty": "Ľahké",
+    "rating": 4.6,
+    "image": "🥪",
+    "description": "Nasycujúci toast s volským okom a špenátom, ideálny na rýchlu raňajku alebo večeru.",
+    "ingredients": ["2 krajce chleba", "2 vajcia", "Hŕstka špenátu", "Maslo", "Soľ a korenie"]
+  },
+  {
+    "id": 3,
+    "title": "Kuskusová miska s zeleninou",
+    "category": "Vegetariánske",
+    "time": 15,
+    "difficulty": "Ľahké",
+    "rating": 4.7,
+    "image": "🥗",
+    "description": "Farebná zeleninová miska s nadýchaným kuskusom a citrónovým dresingom.",
+    "ingredients": ["150 g kuskusu", "Paprika", "Uhorka", "Cherry paradajky", "Citrón"]
+  },
+  {
+    "id": 4,
+    "title": "Krémová paradajková polievka",
+    "category": "Polievky",
+    "time": 15,
+    "difficulty": "Ľahké",
+    "rating": 4.5,
+    "image": "🥣",
+    "description": "Rýchla a hustá polievka z paradajkovej konzervy s cibuľou a smotanou.",
+    "ingredients": ["400 g krájaných paradajok", "1 cibuľa", "200 ml smotany", "Cesnak", "Bazalka"]
+  },
+  {
+    "id": 5,
+    "title": "Kuracie wrapy s jogurtom",
+    "category": "Mäso",
+    "time": 14,
+    "difficulty": "Stredné",
+    "rating": 4.9,
+    "image": "🌯",
+    "description": "Pikantné kuracie kúsky s čerstvou zeleninou a jogurtovou omáčkou zabalené v tortille.",
+    "ingredients": ["2 tortilly", "200 g kuracieho mäsa", "Jogurt", "Uhorka", "Paprika"]
+  },
+  {
+    "id": 6,
+    "title": "Jahodový jogurtový pohár",
+    "category": "Dezerty",
+    "time": 5,
+    "difficulty": "Ľahké",
+    "rating": 4.4,
+    "image": "🍓",
+    "description": "Svieži dezert z jogurtu, jahôd a chrumkavých vločiek.",
+    "ingredients": ["250 g jogurtu", "150 g jahôd", "3 lyžice vločiek", "Med"]
+  }
+]
