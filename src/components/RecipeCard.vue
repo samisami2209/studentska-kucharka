@@ -1,5 +1,6 @@
 <script setup>
 import { RouterLink } from 'vue-router'
+import StarRating from './StarRating.vue'
 
 defineProps({
   recipe: {
@@ -25,7 +26,7 @@ const emit = defineEmits(['toggle-favorite'])
     <div class="recipe-card-body">
       <div class="recipe-card-meta">
         <span>{{ recipe.category }}</span>
-        <span :aria-label="`Hodnotenie ${recipe.rating} z 5`">★ {{ recipe.rating }}</span>
+        <StarRating :rating="recipe.rating" />
       </div>
 
       <h2>

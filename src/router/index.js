@@ -11,9 +11,13 @@ const router = createRouter({
       component: () => import('../views/RecipesView.vue'),
     },
     {
-      path: '/recepty/:id',
+      path: '/recept/:id',
       name: 'recipe-detail',
       component: () => import('../views/RecipeDetailView.vue'),
+    },
+    {
+      path: '/recepty/:id',
+      redirect: (to) => ({ name: 'recipe-detail', params: { id: to.params.id } }),
     },
     {
       path: '/oblubene',

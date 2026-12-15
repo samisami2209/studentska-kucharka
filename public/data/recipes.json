@@ -8,7 +8,12 @@
     "rating": 4.8,
     "image": "🍝",
     "description": "Krémové cestoviny bez vareného dresingu, pripravené z avokáda, citróna a čerstvého česnaku.",
-    "ingredients": ["200 g cestovín", "1 zrelé avokádo", "1 citrón", "2 strúčiky cesnaku", "Parmezán"]
+    "ingredients": ["200 g cestovín", "1 zrelé avokádo", "1 citrón", "2 strúčiky cesnaku", "Parmezán"],
+    "steps": [
+      "Cestoviny uvar podľa návodu na obale a odlož si trochu vody z varenia.",
+      "Avokádo roztlač s citrónovou šťavou, cesnakom, soľou a korením.",
+      "Omáčku premiešaj s cestovinami, podľa potreby zrieď vodou z varenia a posyp parmezánom."
+    ]
   },
   {
     "id": 2,
@@ -19,7 +24,12 @@
     "rating": 4.6,
     "image": "🥪",
     "description": "Nasycujúci toast s volským okom a špenátom, ideálny na rýchlu raňajku alebo večeru.",
-    "ingredients": ["2 krajce chleba", "2 vajcia", "Hŕstka špenátu", "Maslo", "Soľ a korenie"]
+    "ingredients": ["2 krajce chleba", "2 vajcia", "Hŕstka špenátu", "Maslo", "Soľ a korenie"],
+    "steps": [
+      "Chlieb opeč na panvici alebo v hriankovači.",
+      "Na troche masla krátko opeč špenát a odlož ho bokom.",
+      "Na panvici priprav vajcia, osoľ ich a podávaj na toaste so špenátom."
+    ]
   },
   {
     "id": 3,
@@ -30,7 +40,12 @@
     "rating": 4.7,
     "image": "🥗",
     "description": "Farebná zeleninová miska s nadýchaným kuskusom a citrónovým dresingom.",
-    "ingredients": ["150 g kuskusu", "Paprika", "Uhorka", "Cherry paradajky", "Citrón"]
+    "ingredients": ["150 g kuskusu", "Paprika", "Uhorka", "Cherry paradajky", "Citrón"],
+    "steps": [
+      "Kuskus zalej vriacou osolenou vodou podľa návodu a nechaj ho prikrytý napučať.",
+      "Papriku, uhorku a paradajky nakrájaj na malé kúsky.",
+      "Kuskus premiešaj so zeleninou, citrónovou šťavou, soľou a korením."
+    ]
   },
   {
     "id": 4,
@@ -41,7 +56,12 @@
     "rating": 4.5,
     "image": "🥣",
     "description": "Rýchla a hustá polievka z paradajkovej konzervy s cibuľou a smotanou.",
-    "ingredients": ["400 g krájaných paradajok", "1 cibuľa", "200 ml smotany", "Cesnak", "Bazalka"]
+    "ingredients": ["400 g krájaných paradajok", "1 cibuľa", "200 ml smotany", "Cesnak", "Bazalka"],
+    "steps": [
+      "Nadrobno nakrájanú cibuľu krátko opeč na troche oleja a pridaj cesnak.",
+      "Pridaj paradajky, osoľ, okoreň a nechaj niekoľko minút prebublať.",
+      "Vmiešaj smotanu, polievku rozmixuj dohladka a podávaj s bazalkou."
+    ]
   },
   {
     "id": 5,
@@ -52,7 +72,12 @@
     "rating": 4.9,
     "image": "🌯",
     "description": "Pikantné kuracie kúsky s čerstvou zeleninou a jogurtovou omáčkou zabalené v tortille.",
-    "ingredients": ["2 tortilly", "200 g kuracieho mäsa", "Jogurt", "Uhorka", "Paprika"]
+    "ingredients": ["2 tortilly", "200 g kuracieho mäsa", "Jogurt", "Uhorka", "Paprika"],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky, osoľ, okoreň a dôkladne opeč na panvici.",
+      "Uhorku a papriku nakrájaj a zmiešaj jogurt s trochou soli.",
+      "Tortilly naplň mäsom, zeleninou a jogurtovou omáčkou, potom ich zabaľ."
+    ]
   },
   {
     "id": 6,
@@ -63,6 +88,11 @@
     "rating": 4.4,
     "image": "🍓",
     "description": "Svieži dezert z jogurtu, jahôd a chrumkavých vločiek.",
-    "ingredients": ["250 g jogurtu", "150 g jahôd", "3 lyžice vločiek", "Med"]
+    "ingredients": ["250 g jogurtu", "150 g jahôd", "3 lyžice vločiek", "Med"],
+    "steps": [
+      "Jahody umy a nakrájaj na menšie kúsky.",
+      "Do pohára striedavo navrstvi jogurt, jahody a vločky.",
+      "Podľa chuti dezert pokvapkaj medom a podávaj."
+    ]
   }
 ]
