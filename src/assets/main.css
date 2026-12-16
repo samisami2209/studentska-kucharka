@@ -955,6 +955,106 @@ main {
   margin-bottom: 14px;
 }
 
+.recipe-form {
+  margin-top: 30px;
+  padding: 28px;
+  border: 1px solid #e8e5da;
+  border-radius: 18px;
+  background: white;
+}
+
+.recipe-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.recipe-form label {
+  display: grid;
+  gap: 8px;
+  color: #4f554b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.recipe-form input,
+.recipe-form select,
+.recipe-form textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1px solid #dedfd5;
+  border-radius: 8px;
+  background: white;
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.recipe-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.recipe-form input:focus,
+.recipe-form select:focus,
+.recipe-form textarea:focus {
+  border-color: var(--color-green);
+  outline: 3px solid rgba(49, 91, 61, 0.12);
+}
+
+.recipe-form-wide {
+  grid-column: 1 / -1;
+}
+
+.recipe-form-message {
+  margin: 20px 0 0;
+  color: var(--color-green);
+  font-size: 14px;
+}
+
+.recipe-form-message a {
+  margin-left: 6px;
+  font-weight: 700;
+}
+
+.recipe-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.recipe-form-actions button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.delete-recipe-button {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid #dedfd5;
+  border-radius: 7px;
+  background: white;
+  color: #a23b32;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.delete-recipe-button:hover {
+  border-color: #a23b32;
+  background: #fff5f2;
+}
+
+.persistence-error {
+  width: min(1120px, calc(100% - 48px));
+  margin: 18px auto 0;
+  color: #a23b32;
+  font-size: 14px;
+}
+
 @media (max-width: 760px) {
   .recipes-page {
     width: min(100% - 36px, 560px);
@@ -1000,5 +1100,17 @@ main {
 
   .recipe-detail-section {
     padding: 22px;
+  }
+
+  .recipe-form {
+    padding: 20px;
+  }
+
+  .recipe-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-form-wide {
+    grid-column: auto;
   }
 }

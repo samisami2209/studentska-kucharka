@@ -61,7 +61,7 @@ onMounted(recipesStore.loadRecipes)
           <p class="eyebrow">Jednoduchý postup</p>
           <h2 id="steps-title">Ako na to</h2>
           <ol class="recipe-steps">
-            <li v-for="(step, index) in recipe.steps" :key="step">
+            <li v-for="(step, index) in recipe.steps" :key="`${index}-${step}`">
               <span class="recipe-step-number" aria-hidden="true">{{ index + 1 }}</span>
               <span>{{ step }}</span>
             </li>

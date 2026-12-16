@@ -9,7 +9,7 @@ defineProps({
 
 <template>
   <ul class="ingredients-list">
-    <li v-for="ingredient in ingredients" :key="ingredient">
+    <li v-for="(ingredient, index) in ingredients" :key="`${index}-${ingredient}`">
       {{ ingredient }}
     </li>
   </ul>

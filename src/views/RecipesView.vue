@@ -50,7 +50,9 @@ onMounted(recipesStore.loadRecipes)
         :key="recipe.id"
         :recipe="recipe"
         :is-favorite="recipesStore.isFavorite(recipe.id)"
+        :is-custom="recipesStore.isCustomRecipe(recipe.id)"
         @toggle-favorite="recipesStore.toggleFavorite"
+        @delete-recipe="recipesStore.removeCustomRecipe"
       />
     </div>
   </section>

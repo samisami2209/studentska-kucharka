@@ -1,5 +1,9 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
+import { storeToRefs } from 'pinia'
+import { useRecipesStore } from './stores/recipes'
+
+const { persistenceError } = storeToRefs(useRecipesStore())
 </script>
 
 <template>
@@ -25,6 +29,9 @@ import { RouterLink, RouterView } from 'vue-router'
     </header>
 
     <main>
+      <p v-if="persistenceError" class="persistence-error" role="alert">
+        {{ persistenceError }}
+      </p>
       <RouterView />
     </main>
 

@@ -11,9 +11,13 @@ defineProps({
     type: Boolean,
     default: false,
   },
+  isCustom: {
+    type: Boolean,
+    default: false,
+  },
 })
 
-const emit = defineEmits(['toggle-favorite'])
+const emit = defineEmits(['toggle-favorite', 'delete-recipe'])
 </script>
 
 <template>
@@ -55,6 +59,15 @@ const emit = defineEmits(['toggle-favorite'])
           @click="emit('toggle-favorite', recipe.id)"
         >
           {{ isFavorite ? '♥' : '♡' }}
+        </button>
+        <button
+          v-if="isCustom"
+          type="button"
+          class="delete-recipe-button"
+          :aria-label="`Odstrániť recept ${recipe.title}`"
+          @click="emit('delete-recipe', recipe.id)"
+        >
+          Odstrániť
         </button>
       </div>
     </div>
